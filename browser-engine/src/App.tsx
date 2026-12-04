@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-import { RotateCcw, ShieldAlert, ShieldCheck } from 'lucide-react';
+import { Download, RotateCcw, ShieldAlert, ShieldCheck } from 'lucide-react';
 import { BrowserPanel } from './components/browser/BrowserPanel';
 import { DiagnosticConsole } from './components/inspector/DiagnosticConsole';
 import { HistoryChain } from './components/inspector/HistoryChain';
@@ -31,7 +31,7 @@ export function App() {
             </p>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
             <span
               className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 py-1.5 text-xs font-bold ${
                 ok
@@ -42,6 +42,15 @@ export function App() {
               {ok ? <ShieldCheck className="h-3.5 w-3.5 shrink-0" /> : <ShieldAlert className="h-3.5 w-3.5 shrink-0" />}
               {ok ? `${passedRules}/${totalRules} CONSISTENT` : 'CORRUPTED'}
             </span>
+
+            <a
+              href="/Built-In-Functions-and-Languages-Guide.pdf"
+              download="Built-In-Functions-and-Languages-Guide.pdf"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-cyan-500/40 bg-cyan-500/15 px-3.5 py-1.5 text-xs font-semibold text-cyan-200 transition hover:bg-cyan-500/25"
+            >
+              <Download className="h-3.5 w-3.5 shrink-0" />
+              Built-ins PDF
+            </a>
 
             <button
               type="button"

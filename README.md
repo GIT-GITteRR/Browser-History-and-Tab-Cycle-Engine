@@ -4,6 +4,7 @@ An interactive browser history visualizer, multi-tab cycle engine, and real-time
 
 - **Live Deployment:** https://browser-history-and-tab-cycle-engin.vercel.app
 - **Repository:** https://github.com/GIT-GITteRR/Browser-History-and-Tab-Cycle-Engine
+- **Built-In Functions & Languages PDF:** [Download Guide PDF](https://browser-history-and-tab-cycle-engin.vercel.app/Built-In-Functions-and-Languages-Guide.pdf) (`browser-engine/public/Built-In-Functions-and-Languages-Guide.pdf`)
 
 ---
 
